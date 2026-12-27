@@ -1,0 +1,1079 @@
+{
+  "dataset": "PlantSeg (Wei et al., 2025)",
+  "doi": "10.5281/zenodo.17719108",
+  "license": "CC BY-NC 4.0",
+  "note": "subset: first 8 files per class (sorted names) of the test split; resized to max side 1024",
+  "items": [
+    {
+      "file": "apple_black_rot_143.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.233
+    },
+    {
+      "file": "apple_black_rot_144.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.2142
+    },
+    {
+      "file": "apple_black_rot_149.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.4939
+    },
+    {
+      "file": "apple_black_rot_167.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.2185
+    },
+    {
+      "file": "apple_black_rot_175.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.081
+    },
+    {
+      "file": "apple_black_rot_18.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.1085
+    },
+    {
+      "file": "apple_black_rot_7.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.0416
+    },
+    {
+      "file": "apple_black_rot_google_0001.jpg",
+      "plantseg_class": "apple_black_rot",
+      "label": "Apple___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.0
+    },
+    {
+      "file": "apple_rust_147.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.012
+    },
+    {
+      "file": "apple_rust_152.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.1064
+    },
+    {
+      "file": "apple_rust_177.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.0317
+    },
+    {
+      "file": "apple_rust_2.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.2814
+    },
+    {
+      "file": "apple_rust_33.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.0894
+    },
+    {
+      "file": "apple_rust_4.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.5459
+    },
+    {
+      "file": "apple_rust_49.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.0375
+    },
+    {
+      "file": "apple_rust_6.jpg",
+      "plantseg_class": "apple_rust",
+      "label": "Apple___Cedar_apple_rust",
+      "split": "test",
+      "lesion_fraction": 0.5991
+    },
+    {
+      "file": "apple_scab_18.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.0157
+    },
+    {
+      "file": "apple_scab_23.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.2508
+    },
+    {
+      "file": "apple_scab_32.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.1314
+    },
+    {
+      "file": "apple_scab_50.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.0189
+    },
+    {
+      "file": "apple_scab_51.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.0147
+    },
+    {
+      "file": "apple_scab_66.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.0348
+    },
+    {
+      "file": "apple_scab_77.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.0583
+    },
+    {
+      "file": "apple_scab_8.jpg",
+      "plantseg_class": "apple_scab",
+      "label": "Apple___Apple_scab",
+      "split": "test",
+      "lesion_fraction": 0.0207
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0002.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0452
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0005.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0223
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0008.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0663
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0019.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0615
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0022.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0555
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0028.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0503
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0036.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0224
+    },
+    {
+      "file": "bell_pepper_bacterial_spot_Bing_0079.jpg",
+      "plantseg_class": "bell_pepper_bacterial_spot",
+      "label": "Pepper,_bell___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0711
+    },
+    {
+      "file": "cherry_powdery_mildew_107.jpg",
+      "plantseg_class": "cherry_powdery_mildew",
+      "label": "Cherry_(including_sour)___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.11
+    },
+    {
+      "file": "cherry_powdery_mildew_2.jpg",
+      "plantseg_class": "cherry_powdery_mildew",
+      "label": "Cherry_(including_sour)___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.1545
+    },
+    {
+      "file": "cherry_powdery_mildew_60.jpg",
+      "plantseg_class": "cherry_powdery_mildew",
+      "label": "Cherry_(including_sour)___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.1066
+    },
+    {
+      "file": "cherry_powdery_mildew_65.jpg",
+      "plantseg_class": "cherry_powdery_mildew",
+      "label": "Cherry_(including_sour)___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.2608
+    },
+    {
+      "file": "cherry_powdery_mildew_67.jpg",
+      "plantseg_class": "cherry_powdery_mildew",
+      "label": "Cherry_(including_sour)___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.2701
+    },
+    {
+      "file": "cherry_powdery_mildew_76.jpg",
+      "plantseg_class": "cherry_powdery_mildew",
+      "label": "Cherry_(including_sour)___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.1495
+    },
+    {
+      "file": "corn_gray_leaf_spot_31.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0751
+    },
+    {
+      "file": "corn_gray_leaf_spot_35.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.1466
+    },
+    {
+      "file": "corn_gray_leaf_spot_42.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.5499
+    },
+    {
+      "file": "corn_gray_leaf_spot_google_0014.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0391
+    },
+    {
+      "file": "corn_gray_leaf_spot_google_0015.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0407
+    },
+    {
+      "file": "corn_gray_leaf_spot_google_0020.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.387
+    },
+    {
+      "file": "corn_gray_leaf_spot_google_0024.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.3056
+    },
+    {
+      "file": "corn_gray_leaf_spot_google_0035.jpg",
+      "plantseg_class": "corn_gray_leaf_spot",
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.2136
+    },
+    {
+      "file": "corn_northern_leaf_blight_101.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.1193
+    },
+    {
+      "file": "corn_northern_leaf_blight_14.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.0266
+    },
+    {
+      "file": "corn_northern_leaf_blight_2.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.1254
+    },
+    {
+      "file": "corn_northern_leaf_blight_30.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.2507
+    },
+    {
+      "file": "corn_northern_leaf_blight_33.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.1489
+    },
+    {
+      "file": "corn_northern_leaf_blight_37.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.3161
+    },
+    {
+      "file": "corn_northern_leaf_blight_49.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.3147
+    },
+    {
+      "file": "corn_northern_leaf_blight_53.jpg",
+      "plantseg_class": "corn_northern_leaf_blight",
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "split": "test",
+      "lesion_fraction": 0.0761
+    },
+    {
+      "file": "corn_rust_1.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.5803
+    },
+    {
+      "file": "corn_rust_10.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.3226
+    },
+    {
+      "file": "corn_rust_15.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.2785
+    },
+    {
+      "file": "corn_rust_2.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.314
+    },
+    {
+      "file": "corn_rust_27.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.1339
+    },
+    {
+      "file": "corn_rust_42.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.3084
+    },
+    {
+      "file": "corn_rust_60.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.056
+    },
+    {
+      "file": "corn_rust_69.jpg",
+      "plantseg_class": "corn_rust",
+      "label": "Corn_(maize)___Common_rust_",
+      "split": "test",
+      "lesion_fraction": 0.102
+    },
+    {
+      "file": "grape_black_rot_12.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.1207
+    },
+    {
+      "file": "grape_black_rot_216.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.009
+    },
+    {
+      "file": "grape_black_rot_23.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.1692
+    },
+    {
+      "file": "grape_black_rot_3.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.1945
+    },
+    {
+      "file": "grape_black_rot_33.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.1162
+    },
+    {
+      "file": "grape_black_rot_google_0003.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.2575
+    },
+    {
+      "file": "grape_black_rot_google_0011.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.2462
+    },
+    {
+      "file": "grape_black_rot_google_0013.jpg",
+      "plantseg_class": "grape_black_rot",
+      "label": "Grape___Black_rot",
+      "split": "test",
+      "lesion_fraction": 0.061
+    },
+    {
+      "file": "potato_early_blight_59.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.0607
+    },
+    {
+      "file": "potato_early_blight_6.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.2642
+    },
+    {
+      "file": "potato_early_blight_google_0004.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.038
+    },
+    {
+      "file": "potato_early_blight_google_0018.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.3302
+    },
+    {
+      "file": "potato_early_blight_google_0021.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.0339
+    },
+    {
+      "file": "potato_early_blight_google_0063.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.1319
+    },
+    {
+      "file": "potato_early_blight_google_0077.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.028
+    },
+    {
+      "file": "potato_early_blight_google_0095.jpg",
+      "plantseg_class": "potato_early_blight",
+      "label": "Potato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.096
+    },
+    {
+      "file": "potato_late_blight_11.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0665
+    },
+    {
+      "file": "potato_late_blight_36.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.52
+    },
+    {
+      "file": "potato_late_blight_43.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0918
+    },
+    {
+      "file": "potato_late_blight_6.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0363
+    },
+    {
+      "file": "potato_late_blight_86.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.1366
+    },
+    {
+      "file": "potato_late_blight_95.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0582
+    },
+    {
+      "file": "potato_late_blight_96.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0261
+    },
+    {
+      "file": "potato_late_blight_google_0032.jpg",
+      "plantseg_class": "potato_late_blight",
+      "label": "Potato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0128
+    },
+    {
+      "file": "squash_powdery_mildew_114.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.5369
+    },
+    {
+      "file": "squash_powdery_mildew_129.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.468
+    },
+    {
+      "file": "squash_powdery_mildew_17.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.6113
+    },
+    {
+      "file": "squash_powdery_mildew_20.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.78
+    },
+    {
+      "file": "squash_powdery_mildew_23.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.6754
+    },
+    {
+      "file": "squash_powdery_mildew_28.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.1408
+    },
+    {
+      "file": "squash_powdery_mildew_32.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.3573
+    },
+    {
+      "file": "squash_powdery_mildew_35.jpg",
+      "plantseg_class": "squash_powdery_mildew",
+      "label": "Squash___Powdery_mildew",
+      "split": "test",
+      "lesion_fraction": 0.4976
+    },
+    {
+      "file": "strawberry_leaf_scorch_google_0037.jpg",
+      "plantseg_class": "strawberry_leaf_scorch",
+      "label": "Strawberry___Leaf_scorch",
+      "split": "test",
+      "lesion_fraction": 0.4677
+    },
+    {
+      "file": "strawberry_leaf_scorch_google_0133.jpg",
+      "plantseg_class": "strawberry_leaf_scorch",
+      "label": "Strawberry___Leaf_scorch",
+      "split": "test",
+      "lesion_fraction": 0.0315
+    },
+    {
+      "file": "strawberry_leaf_scorch_google_0186.jpg",
+      "plantseg_class": "strawberry_leaf_scorch",
+      "label": "Strawberry___Leaf_scorch",
+      "split": "test",
+      "lesion_fraction": 0.2214
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_120.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0291
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_14.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.099
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_2.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.3249
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_200.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.3983
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_31.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0366
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_70.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0322
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_71.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.0655
+    },
+    {
+      "file": "tomato_bacterial_leaf_spot_78.jpg",
+      "plantseg_class": "tomato_bacterial_leaf_spot",
+      "label": "Tomato___Bacterial_spot",
+      "split": "test",
+      "lesion_fraction": 0.045
+    },
+    {
+      "file": "tomato_early_blight_10.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.0554
+    },
+    {
+      "file": "tomato_early_blight_118.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.2515
+    },
+    {
+      "file": "tomato_early_blight_136.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.0384
+    },
+    {
+      "file": "tomato_early_blight_14.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.0331
+    },
+    {
+      "file": "tomato_early_blight_155.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.1295
+    },
+    {
+      "file": "tomato_early_blight_159.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.0862
+    },
+    {
+      "file": "tomato_early_blight_160.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.3127
+    },
+    {
+      "file": "tomato_early_blight_172.jpg",
+      "plantseg_class": "tomato_early_blight",
+      "label": "Tomato___Early_blight",
+      "split": "test",
+      "lesion_fraction": 0.1017
+    },
+    {
+      "file": "tomato_late_blight_10.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.017
+    },
+    {
+      "file": "tomato_late_blight_182.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0609
+    },
+    {
+      "file": "tomato_late_blight_185.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0751
+    },
+    {
+      "file": "tomato_late_blight_199.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0658
+    },
+    {
+      "file": "tomato_late_blight_204.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0731
+    },
+    {
+      "file": "tomato_late_blight_205.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.0755
+    },
+    {
+      "file": "tomato_late_blight_207.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.1169
+    },
+    {
+      "file": "tomato_late_blight_209.jpg",
+      "plantseg_class": "tomato_late_blight",
+      "label": "Tomato___Late_blight",
+      "split": "test",
+      "lesion_fraction": 0.2056
+    },
+    {
+      "file": "tomato_leaf_mold_10.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.1509
+    },
+    {
+      "file": "tomato_leaf_mold_148.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.1824
+    },
+    {
+      "file": "tomato_leaf_mold_150.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.0949
+    },
+    {
+      "file": "tomato_leaf_mold_151.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.1243
+    },
+    {
+      "file": "tomato_leaf_mold_163.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.0805
+    },
+    {
+      "file": "tomato_leaf_mold_182.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.4518
+    },
+    {
+      "file": "tomato_leaf_mold_202.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.2805
+    },
+    {
+      "file": "tomato_leaf_mold_203.jpg",
+      "plantseg_class": "tomato_leaf_mold",
+      "label": "Tomato___Leaf_Mold",
+      "split": "test",
+      "lesion_fraction": 0.4594
+    },
+    {
+      "file": "tomato_mosaic_virus_143.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.0715
+    },
+    {
+      "file": "tomato_mosaic_virus_15.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.5385
+    },
+    {
+      "file": "tomato_mosaic_virus_16.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.2045
+    },
+    {
+      "file": "tomato_mosaic_virus_194.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.2221
+    },
+    {
+      "file": "tomato_mosaic_virus_25.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.1646
+    },
+    {
+      "file": "tomato_mosaic_virus_33.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.1435
+    },
+    {
+      "file": "tomato_mosaic_virus_55.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.4836
+    },
+    {
+      "file": "tomato_mosaic_virus_google_0049.jpg",
+      "plantseg_class": "tomato_mosaic_virus",
+      "label": "Tomato___Tomato_mosaic_virus",
+      "split": "test",
+      "lesion_fraction": 0.6081
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_10.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0415
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_18.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0192
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_20.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0469
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_243.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.0413
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_61.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.2098
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_63.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.3629
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_80.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.7005
+    },
+    {
+      "file": "tomato_septoria_leaf_spot_google_0021.jpg",
+      "plantseg_class": "tomato_septoria_leaf_spot",
+      "label": "Tomato___Septoria_leaf_spot",
+      "split": "test",
+      "lesion_fraction": 0.1102
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_15.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.2767
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_17.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.1683
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_18.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.2448
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_227.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.3007
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_4.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.2522
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_40.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.1134
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_44.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.2019
+    },
+    {
+      "file": "tomato_yellow_leaf_curl_virus_62.jpg",
+      "plantseg_class": "tomato_yellow_leaf_curl_virus",
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "split": "test",
+      "lesion_fraction": 0.293
+    }
+  ]
+}

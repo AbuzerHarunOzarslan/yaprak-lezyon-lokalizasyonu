@@ -1,0 +1,802 @@
+[
+ {
+  "file": "IMG_20190726_193549.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6110852360725403,
+  "confident_healthy": false,
+  "severity": 26.815590387274167,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200303.jpg",
+  "label": "Apple___healthy",
+  "p": 0.48798668384552,
+  "confident_healthy": false,
+  "severity": 6.047026836513771,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193812.jpg",
+  "label": "Apple___healthy",
+  "p": 0.898264467716217,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_191409.jpg",
+  "label": "Squash___Powdery_mildew",
+  "p": 0.25731080770492554,
+  "confident_healthy": false,
+  "severity": 29.84525987993194,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192659.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.41946202516555786,
+  "confident_healthy": false,
+  "severity": 7.966196482942895,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194554.jpg",
+  "label": "Apple___healthy",
+  "p": 0.47950947284698486,
+  "confident_healthy": false,
+  "severity": 23.077397186397324,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194349.jpg",
+  "label": "Apple___healthy",
+  "p": 0.750015914440155,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_193711.jpg",
+  "label": "Apple___healthy",
+  "p": 0.20390918850898743,
+  "confident_healthy": false,
+  "severity": 18.919055734606754,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193007.jpg",
+  "label": "Grape___healthy",
+  "p": 0.2201823890209198,
+  "confident_healthy": false,
+  "severity": 14.787150501305769,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194329.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6303426623344421,
+  "confident_healthy": false,
+  "severity": 23.43419979506054,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193422.jpg",
+  "label": "Blueberry___healthy",
+  "p": 0.350771963596344,
+  "confident_healthy": false,
+  "severity": 40.94445119727726,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195059.jpg",
+  "label": "Apple___healthy",
+  "p": 0.539309024810791,
+  "confident_healthy": false,
+  "severity": 3.570431244265369,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192524.jpg",
+  "label": "Strawberry___Leaf_scorch",
+  "p": 0.256929486989975,
+  "confident_healthy": false,
+  "severity": 16.57503563429037,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194539.jpg",
+  "label": "Cherry_(including_sour)___healthy",
+  "p": 0.15688058733940125,
+  "confident_healthy": false,
+  "severity": 19.346255398407596,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192127.jpg",
+  "label": "Pepper,_bell___healthy",
+  "p": 0.1600816398859024,
+  "confident_healthy": false,
+  "severity": 15.46522540057697,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192749.jpg",
+  "label": "Apple___healthy",
+  "p": 0.1948292851448059,
+  "confident_healthy": false,
+  "severity": 26.076660079671278,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200341.jpg",
+  "label": "Apple___healthy",
+  "p": 0.35281845927238464,
+  "confident_healthy": false,
+  "severity": 0.4864827298630899,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200254.jpg",
+  "label": "Apple___healthy",
+  "p": 0.8913653492927551,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_191927.jpg",
+  "label": "Grape___healthy",
+  "p": 0.3694707453250885,
+  "confident_healthy": false,
+  "severity": 14.746418629913775,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195406.jpg",
+  "label": "Apple___healthy",
+  "p": 0.37961143255233765,
+  "confident_healthy": false,
+  "severity": 32.210406109485405,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192643.jpg",
+  "label": "Apple___healthy",
+  "p": 0.8941224217414856,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_194653.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5603969097137451,
+  "confident_healthy": false,
+  "severity": 6.634058394404287,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195943.jpg",
+  "label": "Apple___healthy",
+  "p": 0.4405919313430786,
+  "confident_healthy": false,
+  "severity": 1.7114407219168135,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195312.jpg",
+  "label": "Apple___healthy",
+  "p": 0.3414846360683441,
+  "confident_healthy": false,
+  "severity": 7.108630597220437,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192156.jpg",
+  "label": "Apple___healthy",
+  "p": 0.4077552258968353,
+  "confident_healthy": false,
+  "severity": 35.26671727279001,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193022.jpg",
+  "label": "Pepper,_bell___Bacterial_spot",
+  "p": 0.28199878334999084,
+  "confident_healthy": false,
+  "severity": 9.199065222009773,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191936.jpg",
+  "label": "Blueberry___healthy",
+  "p": 0.1220824122428894,
+  "confident_healthy": false,
+  "severity": 5.850215810553331,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200143.jpg",
+  "label": "Apple___healthy",
+  "p": 0.31026002764701843,
+  "confident_healthy": false,
+  "severity": 2.596478197629437,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191744.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5955829620361328,
+  "confident_healthy": false,
+  "severity": 10.657682730335432,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195807.jpg",
+  "label": "Blueberry___healthy",
+  "p": 0.14745798707008362,
+  "confident_healthy": false,
+  "severity": 0.4407366598457422,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193211.jpg",
+  "label": "Potato___Early_blight",
+  "p": 0.1260850876569748,
+  "confident_healthy": false,
+  "severity": 34.161618659084354,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194316.jpg",
+  "label": "Apple___healthy",
+  "p": 0.46691006422042847,
+  "confident_healthy": false,
+  "severity": 18.786781349026707,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194919.jpg",
+  "label": "Apple___healthy",
+  "p": 0.26418134570121765,
+  "confident_healthy": false,
+  "severity": 8.79639293616666,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191939.jpg",
+  "label": "Apple___healthy",
+  "p": 0.31842470169067383,
+  "confident_healthy": false,
+  "severity": 12.049945218935358,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193413.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.43292543292045593,
+  "confident_healthy": false,
+  "severity": 23.631433780561917,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193855.jpg",
+  "label": "Grape___healthy",
+  "p": 0.296957790851593,
+  "confident_healthy": false,
+  "severity": 19.9234753731478,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193102.jpg",
+  "label": "Apple___healthy",
+  "p": 0.7902342081069946,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_195345.jpg",
+  "label": "Apple___Apple_scab",
+  "p": 0.2668658494949341,
+  "confident_healthy": false,
+  "severity": 4.0836298932384345,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195454.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5160958766937256,
+  "confident_healthy": false,
+  "severity": 0.5252310351705338,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192455.jpg",
+  "label": "Blueberry___healthy",
+  "p": 0.21604891121387482,
+  "confident_healthy": false,
+  "severity": 36.07444888715898,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194859.jpg",
+  "label": "Squash___Powdery_mildew",
+  "p": 0.16785547137260437,
+  "confident_healthy": false,
+  "severity": 10.302115663885646,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200405.jpg",
+  "label": "Apple___healthy",
+  "p": 0.43629512190818787,
+  "confident_healthy": false,
+  "severity": 1.9175536408177056,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193920.jpg",
+  "label": "Grape___healthy",
+  "p": 0.34951892495155334,
+  "confident_healthy": false,
+  "severity": 4.445311969583814,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194623.jpg",
+  "label": "Grape___healthy",
+  "p": 0.17856156826019287,
+  "confident_healthy": false,
+  "severity": 7.3015719779247314,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192702.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.5962571501731873,
+  "confident_healthy": false,
+  "severity": 14.158746634662169,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191627.jpg",
+  "label": "Apple___healthy",
+  "p": 0.21757595241069794,
+  "confident_healthy": false,
+  "severity": 20.96496619545175,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194741.jpg",
+  "label": "Apple___healthy",
+  "p": 0.46579328179359436,
+  "confident_healthy": false,
+  "severity": 6.8454481298518,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_190945.jpg",
+  "label": "Blueberry___healthy",
+  "p": 0.34183451533317566,
+  "confident_healthy": false,
+  "severity": 7.998072753553361,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191920.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.4665030837059021,
+  "confident_healthy": false,
+  "severity": 18.193449823355294,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193631.jpg",
+  "label": "Grape___healthy",
+  "p": 0.3843177556991577,
+  "confident_healthy": false,
+  "severity": 2.7194158843689467,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195700.jpg",
+  "label": "Apple___healthy",
+  "p": 0.27600428462028503,
+  "confident_healthy": false,
+  "severity": 44.23396592325807,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195425.jpg",
+  "label": "Potato___Late_blight",
+  "p": 0.16548900306224823,
+  "confident_healthy": false,
+  "severity": 13.198426614852377,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_190843.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.5206828117370605,
+  "confident_healthy": false,
+  "severity": 58.984964408073424,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195352.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5198046565055847,
+  "confident_healthy": false,
+  "severity": 50.8256758556399,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194413.jpg",
+  "label": "Apple___Apple_scab",
+  "p": 0.43264564871788025,
+  "confident_healthy": false,
+  "severity": 12.027032664469568,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193215.jpg",
+  "label": "Apple___healthy",
+  "p": 0.4038478434085846,
+  "confident_healthy": false,
+  "severity": 10.66573448302649,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192625.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6307236552238464,
+  "confident_healthy": false,
+  "severity": 16.976888337908438,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193127.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5032873749732971,
+  "confident_healthy": false,
+  "severity": 15.273633587250325,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191633.jpg",
+  "label": "Cherry_(including_sour)___healthy",
+  "p": 0.12139952182769775,
+  "confident_healthy": false,
+  "severity": 7.85172440760147,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192413.jpg",
+  "label": "Apple___healthy",
+  "p": 0.432532399892807,
+  "confident_healthy": false,
+  "severity": 5.219516452823601,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194934.jpg",
+  "label": "Apple___Black_rot",
+  "p": 0.1471100002527237,
+  "confident_healthy": false,
+  "severity": 5.724313774867792,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192532.jpg",
+  "label": "Grape___healthy",
+  "p": 0.20845583081245422,
+  "confident_healthy": false,
+  "severity": 13.87028043841296,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192618.jpg",
+  "label": "Apple___healthy",
+  "p": 0.46865376830101013,
+  "confident_healthy": false,
+  "severity": 10.722759971375842,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192135.jpg",
+  "label": "Apple___healthy",
+  "p": 0.17598170042037964,
+  "confident_healthy": false,
+  "severity": 35.98398459277279,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194727.jpg",
+  "label": "Apple___healthy",
+  "p": 0.18725372850894928,
+  "confident_healthy": false,
+  "severity": 7.199081323728991,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194148.jpg",
+  "label": "Pepper,_bell___Bacterial_spot",
+  "p": 0.14964939653873444,
+  "confident_healthy": false,
+  "severity": 10.852729808001715,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191911.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6471733450889587,
+  "confident_healthy": false,
+  "severity": 7.41558696505693,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191850.jpg",
+  "label": "Apple___Apple_scab",
+  "p": 0.3983646035194397,
+  "confident_healthy": false,
+  "severity": 32.148313037405615,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193110.jpg",
+  "label": "Apple___Apple_scab",
+  "p": 0.41794368624687195,
+  "confident_healthy": false,
+  "severity": 30.930468427181548,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194552.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6546054482460022,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_194400.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6603496074676514,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_191956.jpg",
+  "label": "Apple___healthy",
+  "p": 0.47955116629600525,
+  "confident_healthy": false,
+  "severity": 14.386071537100262,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_193001.jpg",
+  "label": "Grape___healthy",
+  "p": 0.27189385890960693,
+  "confident_healthy": false,
+  "severity": 17.61632625456513,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200041.jpg",
+  "label": "Apple___healthy",
+  "p": 0.4784778654575348,
+  "confident_healthy": false,
+  "severity": 2.8224933227459754,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192853.jpg",
+  "label": "Apple___healthy",
+  "p": 0.7014270424842834,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_192031.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5708706974983215,
+  "confident_healthy": false,
+  "severity": 10.138620245003224,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195951.jpg",
+  "label": "Apple___healthy",
+  "p": 0.19435958564281464,
+  "confident_healthy": false,
+  "severity": 24.058257664299198,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195829.jpg",
+  "label": "Apple___healthy",
+  "p": 0.299236923456192,
+  "confident_healthy": false,
+  "severity": 4.248232178447593,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194718.jpg",
+  "label": "Apple___healthy",
+  "p": 0.7103255391120911,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_200048.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5893770456314087,
+  "confident_healthy": false,
+  "severity": 26.30839220327699,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200249.jpg",
+  "label": "Apple___healthy",
+  "p": 0.525002121925354,
+  "confident_healthy": false,
+  "severity": 0.7922272047832586,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195547.jpg",
+  "label": "Apple___healthy",
+  "p": 0.5889307856559753,
+  "confident_healthy": false,
+  "severity": 39.89365987271409,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195223.jpg",
+  "label": "Apple___healthy",
+  "p": 0.9189268946647644,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_192804.jpg",
+  "label": "Grape___healthy",
+  "p": 0.44699496030807495,
+  "confident_healthy": false,
+  "severity": 12.579232156660655,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194139.jpg",
+  "label": "Apple___healthy",
+  "p": 0.290530800819397,
+  "confident_healthy": false,
+  "severity": 7.280278507298601,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195927.jpg",
+  "label": "Apple___healthy",
+  "p": 0.1523263305425644,
+  "confident_healthy": false,
+  "severity": 1.5019697964543663,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195257.jpg",
+  "label": "Blueberry___healthy",
+  "p": 0.2009705752134323,
+  "confident_healthy": false,
+  "severity": 8.472994275284162,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_200540.jpg",
+  "label": "Apple___healthy",
+  "p": 0.915942370891571,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_193107.jpg",
+  "label": "Apple___Apple_scab",
+  "p": 0.6200081706047058,
+  "confident_healthy": false,
+  "severity": 20.51226351751649,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_195041.jpg",
+  "label": "Pepper,_bell___Bacterial_spot",
+  "p": 0.1635800004005432,
+  "confident_healthy": false,
+  "severity": 53.97488789237668,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192623.jpg",
+  "label": "Apple___healthy",
+  "p": 0.7444806098937988,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_192845.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6437288522720337,
+  "confident_healthy": false,
+  "severity": 38.143023494759916,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192354.jpg",
+  "label": "Grape___healthy",
+  "p": 0.2838759124279022,
+  "confident_healthy": false,
+  "severity": 7.176253758851489,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192411.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.32172891497612,
+  "confident_healthy": false,
+  "severity": 6.655825823791133,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_192404.jpg",
+  "label": "Soybean___healthy",
+  "p": 0.1832946538925171,
+  "confident_healthy": false,
+  "severity": 5.913194938148727,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191316.jpg",
+  "label": "Apple___healthy",
+  "p": 0.9002302289009094,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_200023.jpg",
+  "label": "Apple___healthy",
+  "p": 0.3369225859642029,
+  "confident_healthy": false,
+  "severity": 22.99241433429244,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_194325.jpg",
+  "label": "Apple___healthy",
+  "p": 0.6570746302604675,
+  "confident_healthy": true,
+  "severity": 0.0,
+  "alarm": false
+ },
+ {
+  "file": "IMG_20190726_191726.jpg",
+  "label": "Tomato___Late_blight",
+  "p": 0.24811753630638123,
+  "confident_healthy": false,
+  "severity": 23.341356538912546,
+  "alarm": true
+ },
+ {
+  "file": "IMG_20190726_191908.jpg",
+  "label": "Apple___healthy",
+  "p": 0.30297157168388367,
+  "confident_healthy": false,
+  "severity": 7.459966150240854,
+  "alarm": true
+ }
+]

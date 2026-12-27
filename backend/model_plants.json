@@ -1,0 +1,252 @@
+[
+  {
+    "id": "dataset-Apple",
+    "name": "Elma",
+    "alias": "Apple",
+    "classes": [
+      {
+        "label": "Apple___Apple_scab",
+        "name": "Elma karalekesi"
+      },
+      {
+        "label": "Apple___Black_rot",
+        "name": "Siyah çürüklük"
+      },
+      {
+        "label": "Apple___Cedar_apple_rust",
+        "name": "Elma pası"
+      },
+      {
+        "label": "Apple___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Blueberry",
+    "name": "Yaban mersini",
+    "alias": "Blueberry",
+    "classes": [
+      {
+        "label": "Blueberry___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Cherry_(including_sour)",
+    "name": "Kiraz / Vişne",
+    "alias": "Cherry (including sour)",
+    "classes": [
+      {
+        "label": "Cherry_(including_sour)___Powdery_mildew",
+        "name": "Külleme"
+      },
+      {
+        "label": "Cherry_(including_sour)___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Corn_(maize)",
+    "name": "Mısır",
+    "alias": "Corn (maize)",
+    "classes": [
+      {
+        "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "name": "Cercospora / gri yaprak lekesi"
+      },
+      {
+        "label": "Corn_(maize)___Common_rust_",
+        "name": "Yaygın pas"
+      },
+      {
+        "label": "Corn_(maize)___Northern_Leaf_Blight",
+        "name": "Kuzey yaprak yanıklığı"
+      },
+      {
+        "label": "Corn_(maize)___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Grape",
+    "name": "Üzüm",
+    "alias": "Grape",
+    "classes": [
+      {
+        "label": "Grape___Black_rot",
+        "name": "Siyah çürüklük"
+      },
+      {
+        "label": "Grape___Esca_(Black_Measles)",
+        "name": "Esca (kav hastalığı)"
+      },
+      {
+        "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "name": "Isariopsis yaprak lekesi"
+      },
+      {
+        "label": "Grape___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Orange",
+    "name": "Portakal",
+    "alias": "Orange",
+    "classes": [
+      {
+        "label": "Orange___Haunglongbing_(Citrus_greening)",
+        "name": "Turunçgil yeşillenmesi (HLB)"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Peach",
+    "name": "Şeftali",
+    "alias": "Peach",
+    "classes": [
+      {
+        "label": "Peach___Bacterial_spot",
+        "name": "Bakteriyel leke"
+      },
+      {
+        "label": "Peach___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Pepper,_bell",
+    "name": "Dolmalık biber",
+    "alias": "Pepper, bell",
+    "classes": [
+      {
+        "label": "Pepper,_bell___Bacterial_spot",
+        "name": "Bakteriyel leke"
+      },
+      {
+        "label": "Pepper,_bell___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Potato",
+    "name": "Patates",
+    "alias": "Potato",
+    "classes": [
+      {
+        "label": "Potato___Early_blight",
+        "name": "Erken yanıklık"
+      },
+      {
+        "label": "Potato___Late_blight",
+        "name": "Geç yanıklık"
+      },
+      {
+        "label": "Potato___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Raspberry",
+    "name": "Ahududu",
+    "alias": "Raspberry",
+    "classes": [
+      {
+        "label": "Raspberry___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Soybean",
+    "name": "Soya",
+    "alias": "Soybean",
+    "classes": [
+      {
+        "label": "Soybean___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Squash",
+    "name": "Kabak",
+    "alias": "Squash",
+    "classes": [
+      {
+        "label": "Squash___Powdery_mildew",
+        "name": "Külleme"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Strawberry",
+    "name": "Çilek",
+    "alias": "Strawberry",
+    "classes": [
+      {
+        "label": "Strawberry___Leaf_scorch",
+        "name": "Yaprak yanıklığı"
+      },
+      {
+        "label": "Strawberry___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  },
+  {
+    "id": "dataset-Tomato",
+    "name": "Domates",
+    "alias": "Tomato",
+    "classes": [
+      {
+        "label": "Tomato___Bacterial_spot",
+        "name": "Bakteriyel leke"
+      },
+      {
+        "label": "Tomato___Early_blight",
+        "name": "Erken yanıklık"
+      },
+      {
+        "label": "Tomato___Late_blight",
+        "name": "Geç yanıklık"
+      },
+      {
+        "label": "Tomato___Leaf_Mold",
+        "name": "Yaprak küfü"
+      },
+      {
+        "label": "Tomato___Septoria_leaf_spot",
+        "name": "Septoria yaprak lekesi"
+      },
+      {
+        "label": "Tomato___Spider_mites Two-spotted_spider_mite",
+        "name": "İki noktalı kırmızı örümcek"
+      },
+      {
+        "label": "Tomato___Target_Spot",
+        "name": "Hedef leke"
+      },
+      {
+        "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "name": "Domates sarı yaprak kıvırcıklık virüsü"
+      },
+      {
+        "label": "Tomato___Tomato_mosaic_virus",
+        "name": "Domates mozaik virüsü"
+      },
+      {
+        "label": "Tomato___healthy",
+        "name": "Sağlıklı yaprak"
+      }
+    ]
+  }
+]

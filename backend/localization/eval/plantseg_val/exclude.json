@@ -1,0 +1,22 @@
+{
+  "reason": "Yaprak modeli kapsamı dışı (gözle işaretlendi, 2026-11-20)",
+  "files": {
+    "apple_black_rot_google_0012.jpg": "meyve",
+    "apple_black_rot_google_0015.jpg": "meyve",
+    "apple_rust_159.jpg": "meyve",
+    "apple_scab_11.jpg": "meyve",
+    "apple_scab_45.jpg": "meyve",
+    "apple_scab_google_0029.jpg": "meyve",
+    "apple_scab_google_0032.jpg": "meyve",
+    "grape_black_rot_141.jpg": "meyve",
+    "grape_black_rot_171.jpg": "meyve",
+    "grape_black_rot_21.jpg": "meyve",
+    "grape_black_rot_google_0005.jpg": "meyve",
+    "tomato_bacterial_leaf_spot_177.jpg": "meyve",
+    "tomato_early_blight_1.jpg": "meyve",
+    "tomato_early_blight_28.jpg": "meyve",
+    "tomato_late_blight_33.jpg": "meyve",
+    "tomato_late_blight_41.jpg": "meyve",
+    "tomato_late_blight_69.jpg": "meyve"
+  }
+}

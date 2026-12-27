@@ -1,0 +1,2499 @@
+[
+  {
+    "file": "pd_apple_healthy.jpg",
+    "source": "PlantDoc",
+    "expected": "Apple___healthy",
+    "predicted": "Pepper,_bell___healthy",
+    "probability": 0.1404,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      288,
+      512
+    ],
+    "severity_classic": 50.02,
+    "severity_combined": 12.08,
+    "lesions_classic": 4,
+    "lesions_combined": 4,
+    "boxes": [
+      [
+        144,
+        344,
+        77,
+        122
+      ],
+      [
+        9,
+        217,
+        64,
+        45
+      ],
+      [
+        157,
+        254,
+        64,
+        91
+      ],
+      [
+        114,
+        325,
+        35,
+        20
+      ]
+    ],
+    "ms": {
+      "classic": 77.0,
+      "model_cam": 22.3,
+      "combine": 4.2
+    }
+  },
+  {
+    "file": "pd_apple_scab.jpg",
+    "source": "PlantDoc",
+    "expected": "Apple___Apple_scab",
+    "predicted": "Apple___Cedar_apple_rust",
+    "probability": 0.3289,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      512,
+      343
+    ],
+    "severity_classic": 40.62,
+    "severity_combined": 39.03,
+    "lesions_classic": 7,
+    "lesions_combined": 8,
+    "boxes": [
+      [
+        304,
+        119,
+        78,
+        96
+      ],
+      [
+        297,
+        84,
+        49,
+        38
+      ],
+      [
+        369,
+        104,
+        17,
+        19
+      ],
+      [
+        351,
+        93,
+        7,
+        4
+      ],
+      [
+        349,
+        107,
+        5,
+        5
+      ],
+      [
+        278,
+        96,
+        4,
+        2
+      ],
+      [
+        333,
+        87,
+        2,
+        2
+      ],
+      [
+        336,
+        88,
+        3,
+        1
+      ]
+    ],
+    "ms": {
+      "classic": 23.3,
+      "model_cam": 17.5,
+      "combine": 6.1
+    }
+  },
+  {
+    "file": "pd_corn_rust.jpg",
+    "source": "PlantDoc",
+    "expected": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "probability": 0.803,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      432,
+      287
+    ],
+    "severity_classic": 30.51,
+    "severity_combined": 24.45,
+    "lesions_classic": 18,
+    "lesions_combined": 14,
+    "boxes": [
+      [
+        0,
+        101,
+        173,
+        186
+      ],
+      [
+        229,
+        65,
+        65,
+        96
+      ],
+      [
+        135,
+        134,
+        72,
+        108
+      ],
+      [
+        379,
+        158,
+        36,
+        34
+      ],
+      [
+        202,
+        91,
+        25,
+        56
+      ],
+      [
+        348,
+        138,
+        23,
+        38
+      ],
+      [
+        404,
+        202,
+        28,
+        28
+      ],
+      [
+        243,
+        194,
+        28,
+        39
+      ],
+      [
+        229,
+        163,
+        18,
+        33
+      ],
+      [
+        306,
+        170,
+        18,
+        24
+      ],
+      [
+        0,
+        71,
+        8,
+        30
+      ],
+      [
+        323,
+        215,
+        17,
+        32
+      ],
+      [
+        81,
+        79,
+        18,
+        16
+      ],
+      [
+        320,
+        140,
+        16,
+        15
+      ]
+    ],
+    "ms": {
+      "classic": 16.8,
+      "model_cam": 16.0,
+      "combine": 9.6
+    }
+  },
+  {
+    "file": "pd_grape_black_rot.jpg",
+    "source": "PlantDoc",
+    "expected": "Grape___Black_rot",
+    "predicted": "Grape___Black_rot",
+    "probability": 0.9669,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      479,
+      302
+    ],
+    "severity_classic": 24.0,
+    "severity_combined": 23.13,
+    "lesions_classic": 24,
+    "lesions_combined": 24,
+    "boxes": [
+      [
+        150,
+        74,
+        178,
+        228
+      ],
+      [
+        332,
+        49,
+        147,
+        253
+      ],
+      [
+        272,
+        0,
+        122,
+        71
+      ],
+      [
+        79,
+        150,
+        39,
+        35
+      ],
+      [
+        321,
+        83,
+        50,
+        46
+      ],
+      [
+        306,
+        151,
+        46,
+        31
+      ],
+      [
+        300,
+        183,
+        26,
+        39
+      ],
+      [
+        50,
+        124,
+        24,
+        32
+      ],
+      [
+        352,
+        138,
+        30,
+        26
+      ],
+      [
+        378,
+        186,
+        19,
+        34
+      ],
+      [
+        234,
+        152,
+        36,
+        21
+      ],
+      [
+        305,
+        108,
+        24,
+        19
+      ],
+      [
+        75,
+        42,
+        25,
+        23
+      ],
+      [
+        249,
+        183,
+        18,
+        24
+      ],
+      [
+        166,
+        27,
+        31,
+        12
+      ],
+      [
+        346,
+        65,
+        23,
+        10
+      ],
+      [
+        210,
+        0,
+        19,
+        12
+      ],
+      [
+        433,
+        176,
+        15,
+        16
+      ],
+      [
+        166,
+        80,
+        18,
+        11
+      ],
+      [
+        260,
+        128,
+        22,
+        15
+      ],
+      [
+        272,
+        167,
+        14,
+        10
+      ],
+      [
+        378,
+        171,
+        13,
+        14
+      ],
+      [
+        36,
+        63,
+        8,
+        20
+      ],
+      [
+        113,
+        0,
+        36,
+        5
+      ]
+    ],
+    "ms": {
+      "classic": 23.3,
+      "model_cam": 14.8,
+      "combine": 12.7
+    }
+  },
+  {
+    "file": "pd_pepper_leaf_spot.jpg",
+    "source": "PlantDoc",
+    "expected": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Potato___Late_blight",
+    "probability": 0.2838,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      480,
+      360
+    ],
+    "severity_classic": 26.23,
+    "severity_combined": 23.84,
+    "lesions_classic": 26,
+    "lesions_combined": 26,
+    "boxes": [
+      [
+        156,
+        84,
+        304,
+        264
+      ],
+      [
+        5,
+        176,
+        152,
+        66
+      ],
+      [
+        385,
+        0,
+        58,
+        95
+      ],
+      [
+        161,
+        66,
+        73,
+        56
+      ],
+      [
+        75,
+        12,
+        93,
+        92
+      ],
+      [
+        64,
+        130,
+        47,
+        49
+      ],
+      [
+        409,
+        323,
+        71,
+        37
+      ],
+      [
+        160,
+        252,
+        44,
+        35
+      ],
+      [
+        202,
+        319,
+        72,
+        24
+      ],
+      [
+        61,
+        285,
+        31,
+        31
+      ],
+      [
+        383,
+        104,
+        28,
+        27
+      ],
+      [
+        140,
+        131,
+        36,
+        21
+      ],
+      [
+        375,
+        329,
+        29,
+        31
+      ],
+      [
+        1,
+        111,
+        26,
+        33
+      ],
+      [
+        222,
+        215,
+        27,
+        24
+      ],
+      [
+        353,
+        286,
+        31,
+        23
+      ],
+      [
+        234,
+        41,
+        33,
+        32
+      ],
+      [
+        321,
+        42,
+        34,
+        34
+      ],
+      [
+        184,
+        25,
+        22,
+        25
+      ],
+      [
+        448,
+        0,
+        19,
+        19
+      ],
+      [
+        402,
+        154,
+        40,
+        25
+      ],
+      [
+        183,
+        216,
+        31,
+        24
+      ],
+      [
+        214,
+        30,
+        41,
+        13
+      ],
+      [
+        189,
+        146,
+        25,
+        24
+      ],
+      [
+        278,
+        223,
+        23,
+        11
+      ],
+      [
+        254,
+        107,
+        16,
+        25
+      ]
+    ],
+    "ms": {
+      "classic": 22.7,
+      "model_cam": 16.4,
+      "combine": 17.0
+    }
+  },
+  {
+    "file": "pd_potato_early_blight.jpg",
+    "source": "PlantDoc",
+    "expected": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "probability": 0.9157,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      465,
+      350
+    ],
+    "severity_classic": 30.04,
+    "severity_combined": 19.12,
+    "lesions_classic": 4,
+    "lesions_combined": 5,
+    "boxes": [
+      [
+        119,
+        92,
+        273,
+        258
+      ],
+      [
+        385,
+        109,
+        80,
+        241
+      ],
+      [
+        0,
+        135,
+        51,
+        63
+      ],
+      [
+        381,
+        146,
+        25,
+        18
+      ],
+      [
+        325,
+        148,
+        9,
+        22
+      ]
+    ],
+    "ms": {
+      "classic": 22.7,
+      "model_cam": 14.4,
+      "combine": 4.5
+    }
+  },
+  {
+    "file": "pd_tomato_bacterial_spot.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "probability": 0.7678,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      512,
+      384
+    ],
+    "severity_classic": 38.38,
+    "severity_combined": 37.09,
+    "lesions_classic": 4,
+    "lesions_combined": 4,
+    "boxes": [
+      [
+        34,
+        97,
+        181,
+        119
+      ],
+      [
+        207,
+        144,
+        8,
+        12
+      ],
+      [
+        155,
+        173,
+        7,
+        9
+      ],
+      [
+        36,
+        97,
+        8,
+        5
+      ]
+    ],
+    "ms": {
+      "classic": 23.1,
+      "model_cam": 13.2,
+      "combine": 4.4
+    }
+  },
+  {
+    "file": "pd_tomato_early_blight.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "probability": 0.9267,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      150,
+      150
+    ],
+    "severity_classic": 28.04,
+    "severity_combined": 28.04,
+    "lesions_classic": 11,
+    "lesions_combined": 11,
+    "boxes": [
+      [
+        0,
+        30,
+        44,
+        73
+      ],
+      [
+        101,
+        6,
+        49,
+        58
+      ],
+      [
+        75,
+        76,
+        60,
+        44
+      ],
+      [
+        99,
+        119,
+        51,
+        31
+      ],
+      [
+        67,
+        3,
+        36,
+        34
+      ],
+      [
+        47,
+        31,
+        14,
+        6
+      ],
+      [
+        0,
+        70,
+        8,
+        8
+      ],
+      [
+        42,
+        134,
+        11,
+        5
+      ],
+      [
+        88,
+        143,
+        9,
+        7
+      ],
+      [
+        52,
+        115,
+        6,
+        4
+      ],
+      [
+        29,
+        131,
+        6,
+        4
+      ]
+    ],
+    "ms": {
+      "classic": 3.9,
+      "model_cam": 13.1,
+      "combine": 2.3
+    }
+  },
+  {
+    "file": "pd_tomato_early_blight_field.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___Early_blight",
+    "predicted": "Tomato___Early_blight",
+    "probability": 0.7602,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      512,
+      512
+    ],
+    "severity_classic": 21.13,
+    "severity_combined": 21.13,
+    "lesions_classic": 13,
+    "lesions_combined": 13,
+    "boxes": [
+      [
+        275,
+        98,
+        188,
+        184
+      ],
+      [
+        0,
+        97,
+        251,
+        192
+      ],
+      [
+        176,
+        185,
+        77,
+        88
+      ],
+      [
+        242,
+        382,
+        80,
+        61
+      ],
+      [
+        119,
+        0,
+        69,
+        103
+      ],
+      [
+        189,
+        294,
+        59,
+        44
+      ],
+      [
+        268,
+        213,
+        39,
+        92
+      ],
+      [
+        0,
+        248,
+        30,
+        24
+      ],
+      [
+        450,
+        0,
+        39,
+        14
+      ],
+      [
+        502,
+        88,
+        10,
+        45
+      ],
+      [
+        391,
+        62,
+        31,
+        14
+      ],
+      [
+        466,
+        243,
+        24,
+        23
+      ],
+      [
+        327,
+        73,
+        20,
+        14
+      ]
+    ],
+    "ms": {
+      "classic": 34.6,
+      "model_cam": 14.8,
+      "combine": 12.9
+    }
+  },
+  {
+    "file": "pd_tomato_healthy.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___healthy",
+    "predicted": "Tomato___healthy",
+    "probability": 0.3884,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      457,
+      512
+    ],
+    "severity_classic": 7.75,
+    "severity_combined": 7.75,
+    "lesions_classic": 6,
+    "lesions_combined": 6,
+    "boxes": [
+      [
+        204,
+        344,
+        104,
+        168
+      ],
+      [
+        244,
+        257,
+        25,
+        56
+      ],
+      [
+        238,
+        308,
+        37,
+        30
+      ],
+      [
+        276,
+        197,
+        24,
+        31
+      ],
+      [
+        155,
+        208,
+        27,
+        19
+      ],
+      [
+        336,
+        486,
+        39,
+        8
+      ]
+    ],
+    "ms": {
+      "classic": 32.4,
+      "model_cam": 13.9,
+      "combine": 6.2
+    }
+  },
+  {
+    "file": "pd_tomato_late_blight.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "probability": 0.5681,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      512,
+      341
+    ],
+    "severity_classic": 14.2,
+    "severity_combined": 14.2,
+    "lesions_classic": 7,
+    "lesions_combined": 7,
+    "boxes": [
+      [
+        20,
+        101,
+        357,
+        132
+      ],
+      [
+        195,
+        0,
+        55,
+        41
+      ],
+      [
+        404,
+        250,
+        27,
+        41
+      ],
+      [
+        78,
+        105,
+        54,
+        21
+      ],
+      [
+        488,
+        193,
+        24,
+        69
+      ],
+      [
+        250,
+        279,
+        19,
+        41
+      ],
+      [
+        169,
+        323,
+        29,
+        18
+      ]
+    ],
+    "ms": {
+      "classic": 26.4,
+      "model_cam": 14.2,
+      "combine": 5.4
+    }
+  },
+  {
+    "file": "pd_tomato_septoria.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "probability": 0.5625,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      294,
+      512
+    ],
+    "severity_classic": 18.12,
+    "severity_combined": 17.01,
+    "lesions_classic": 30,
+    "lesions_combined": 31,
+    "boxes": [
+      [
+        199,
+        161,
+        57,
+        83
+      ],
+      [
+        192,
+        238,
+        56,
+        53
+      ],
+      [
+        133,
+        428,
+        40,
+        67
+      ],
+      [
+        185,
+        295,
+        44,
+        55
+      ],
+      [
+        178,
+        36,
+        50,
+        72
+      ],
+      [
+        76,
+        291,
+        56,
+        45
+      ],
+      [
+        110,
+        237,
+        34,
+        32
+      ],
+      [
+        127,
+        409,
+        43,
+        23
+      ],
+      [
+        77,
+        102,
+        26,
+        44
+      ],
+      [
+        196,
+        363,
+        34,
+        28
+      ],
+      [
+        112,
+        173,
+        19,
+        32
+      ],
+      [
+        87,
+        49,
+        21,
+        22
+      ],
+      [
+        211,
+        154,
+        15,
+        21
+      ],
+      [
+        196,
+        115,
+        20,
+        21
+      ],
+      [
+        166,
+        0,
+        25,
+        14
+      ],
+      [
+        143,
+        32,
+        23,
+        11
+      ],
+      [
+        97,
+        215,
+        18,
+        13
+      ],
+      [
+        130,
+        381,
+        20,
+        23
+      ],
+      [
+        143,
+        337,
+        14,
+        12
+      ],
+      [
+        70,
+        218,
+        10,
+        18
+      ],
+      [
+        170,
+        382,
+        13,
+        13
+      ],
+      [
+        96,
+        340,
+        16,
+        11
+      ],
+      [
+        101,
+        146,
+        17,
+        9
+      ],
+      [
+        240,
+        118,
+        12,
+        14
+      ],
+      [
+        72,
+        245,
+        11,
+        11
+      ],
+      [
+        146,
+        283,
+        12,
+        9
+      ],
+      [
+        145,
+        140,
+        9,
+        11
+      ],
+      [
+        127,
+        357,
+        10,
+        10
+      ],
+      [
+        86,
+        329,
+        6,
+        14
+      ],
+      [
+        114,
+        373,
+        10,
+        12
+      ],
+      [
+        76,
+        140,
+        1,
+        1
+      ]
+    ],
+    "ms": {
+      "classic": 22.7,
+      "model_cam": 13.1,
+      "combine": 15.7
+    }
+  },
+  {
+    "file": "pd_tomato_septoria_field.jpg",
+    "source": "PlantDoc",
+    "expected": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "probability": 0.5968,
+    "uncertain": true,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      384,
+      512
+    ],
+    "severity_classic": 17.65,
+    "severity_combined": 16.08,
+    "lesions_classic": 19,
+    "lesions_combined": 16,
+    "boxes": [
+      [
+        116,
+        302,
+        230,
+        210
+      ],
+      [
+        0,
+        110,
+        165,
+        206
+      ],
+      [
+        347,
+        174,
+        37,
+        136
+      ],
+      [
+        0,
+        446,
+        58,
+        66
+      ],
+      [
+        212,
+        324,
+        67,
+        58
+      ],
+      [
+        0,
+        135,
+        45,
+        43
+      ],
+      [
+        94,
+        353,
+        41,
+        39
+      ],
+      [
+        60,
+        465,
+        21,
+        21
+      ],
+      [
+        193,
+        295,
+        23,
+        22
+      ],
+      [
+        8,
+        105,
+        25,
+        20
+      ],
+      [
+        311,
+        274,
+        15,
+        25
+      ],
+      [
+        151,
+        251,
+        24,
+        15
+      ],
+      [
+        142,
+        178,
+        12,
+        26
+      ],
+      [
+        62,
+        337,
+        17,
+        22
+      ],
+      [
+        162,
+        225,
+        20,
+        25
+      ],
+      [
+        70,
+        93,
+        22,
+        11
+      ]
+    ],
+    "ms": {
+      "classic": 27.8,
+      "model_cam": 14.8,
+      "combine": 12.2
+    }
+  },
+  {
+    "file": "pv_apple_black_rot.jpg",
+    "source": "PlantVillage",
+    "expected": "Apple___Black_rot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "probability": 0.69,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 7.16,
+    "severity_combined": 6.11,
+    "lesions_classic": 14,
+    "lesions_combined": 14,
+    "boxes": [
+      [
+        90,
+        113,
+        45,
+        36
+      ],
+      [
+        125,
+        154,
+        22,
+        31
+      ],
+      [
+        68,
+        39,
+        24,
+        13
+      ],
+      [
+        192,
+        132,
+        24,
+        9
+      ],
+      [
+        104,
+        201,
+        25,
+        13
+      ],
+      [
+        236,
+        78,
+        9,
+        28
+      ],
+      [
+        78,
+        209,
+        17,
+        11
+      ],
+      [
+        140,
+        96,
+        12,
+        10
+      ],
+      [
+        47,
+        57,
+        9,
+        7
+      ],
+      [
+        135,
+        196,
+        13,
+        7
+      ],
+      [
+        224,
+        96,
+        11,
+        6
+      ],
+      [
+        234,
+        109,
+        7,
+        10
+      ],
+      [
+        223,
+        62,
+        10,
+        8
+      ],
+      [
+        223,
+        132,
+        8,
+        12
+      ]
+    ],
+    "ms": {
+      "classic": 6.8,
+      "model_cam": 15.5,
+      "combine": 4.3
+    }
+  },
+  {
+    "file": "pv_apple_healthy.jpg",
+    "source": "PlantVillage",
+    "expected": "Apple___healthy",
+    "predicted": "Apple___healthy",
+    "probability": 0.9515,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 0.71,
+    "severity_combined": 0.0,
+    "lesions_classic": 4,
+    "lesions_combined": 0,
+    "boxes": [],
+    "ms": {
+      "classic": 6.9,
+      "model_cam": 13.9,
+      "combine": 0.9
+    }
+  },
+  {
+    "file": "pv_apple_scab.jpg",
+    "source": "PlantVillage",
+    "expected": "Apple___Apple_scab",
+    "predicted": "Apple___Apple_scab",
+    "probability": 0.9654,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 18.65,
+    "severity_combined": 18.65,
+    "lesions_classic": 18,
+    "lesions_combined": 18,
+    "boxes": [
+      [
+        89,
+        170,
+        159,
+        86
+      ],
+      [
+        98,
+        93,
+        42,
+        74
+      ],
+      [
+        15,
+        118,
+        54,
+        46
+      ],
+      [
+        50,
+        181,
+        37,
+        31
+      ],
+      [
+        48,
+        7,
+        58,
+        57
+      ],
+      [
+        28,
+        65,
+        21,
+        30
+      ],
+      [
+        153,
+        80,
+        13,
+        12
+      ],
+      [
+        74,
+        69,
+        13,
+        8
+      ],
+      [
+        89,
+        41,
+        9,
+        13
+      ],
+      [
+        165,
+        146,
+        11,
+        9
+      ],
+      [
+        234,
+        158,
+        12,
+        10
+      ],
+      [
+        15,
+        165,
+        8,
+        17
+      ],
+      [
+        32,
+        103,
+        10,
+        11
+      ],
+      [
+        188,
+        62,
+        14,
+        16
+      ],
+      [
+        103,
+        20,
+        11,
+        12
+      ],
+      [
+        96,
+        57,
+        8,
+        9
+      ],
+      [
+        90,
+        29,
+        7,
+        9
+      ],
+      [
+        203,
+        84,
+        10,
+        10
+      ]
+    ],
+    "ms": {
+      "classic": 7.6,
+      "model_cam": 14.7,
+      "combine": 5.2
+    }
+  },
+  {
+    "file": "pv_corn_common_rust.jpg",
+    "source": "PlantVillage",
+    "expected": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Common_rust_",
+    "probability": 0.7238,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 19.34,
+    "severity_combined": 19.34,
+    "lesions_classic": 15,
+    "lesions_combined": 15,
+    "boxes": [
+      [
+        117,
+        127,
+        126,
+        123
+      ],
+      [
+        27,
+        86,
+        42,
+        77
+      ],
+      [
+        34,
+        149,
+        19,
+        23
+      ],
+      [
+        75,
+        163,
+        14,
+        23
+      ],
+      [
+        90,
+        168,
+        11,
+        25
+      ],
+      [
+        105,
+        173,
+        11,
+        20
+      ],
+      [
+        91,
+        64,
+        9,
+        22
+      ],
+      [
+        78,
+        124,
+        12,
+        15
+      ],
+      [
+        89,
+        140,
+        10,
+        17
+      ],
+      [
+        63,
+        18,
+        9,
+        10
+      ],
+      [
+        53,
+        168,
+        9,
+        8
+      ],
+      [
+        70,
+        183,
+        9,
+        12
+      ],
+      [
+        116,
+        200,
+        10,
+        7
+      ],
+      [
+        123,
+        186,
+        7,
+        7
+      ],
+      [
+        73,
+        30,
+        8,
+        6
+      ]
+    ],
+    "ms": {
+      "classic": 6.9,
+      "model_cam": 13.8,
+      "combine": 4.4
+    }
+  },
+  {
+    "file": "pv_grape_black_rot.jpg",
+    "source": "PlantVillage",
+    "expected": "Grape___Black_rot",
+    "predicted": "Grape___Black_rot",
+    "probability": 0.8604,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 16.2,
+    "severity_combined": 16.2,
+    "lesions_classic": 16,
+    "lesions_combined": 16,
+    "boxes": [
+      [
+        107,
+        26,
+        87,
+        67
+      ],
+      [
+        94,
+        189,
+        27,
+        43
+      ],
+      [
+        161,
+        157,
+        23,
+        23
+      ],
+      [
+        158,
+        105,
+        17,
+        29
+      ],
+      [
+        138,
+        176,
+        17,
+        18
+      ],
+      [
+        115,
+        174,
+        13,
+        12
+      ],
+      [
+        194,
+        129,
+        10,
+        9
+      ],
+      [
+        57,
+        77,
+        11,
+        17
+      ],
+      [
+        190,
+        152,
+        8,
+        9
+      ],
+      [
+        177,
+        201,
+        7,
+        10
+      ],
+      [
+        168,
+        95,
+        7,
+        7
+      ],
+      [
+        80,
+        66,
+        7,
+        7
+      ],
+      [
+        54,
+        102,
+        10,
+        7
+      ],
+      [
+        49,
+        143,
+        4,
+        8
+      ],
+      [
+        175,
+        85,
+        6,
+        7
+      ],
+      [
+        162,
+        185,
+        6,
+        5
+      ]
+    ],
+    "ms": {
+      "classic": 6.9,
+      "model_cam": 14.3,
+      "combine": 4.7
+    }
+  },
+  {
+    "file": "pv_grape_healthy.jpg",
+    "source": "PlantVillage",
+    "expected": "Grape___healthy",
+    "predicted": "Grape___healthy",
+    "probability": 0.945,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 4.12,
+    "severity_combined": 0.0,
+    "lesions_classic": 10,
+    "lesions_combined": 0,
+    "boxes": [],
+    "ms": {
+      "classic": 7.5,
+      "model_cam": 14.1,
+      "combine": 1.6
+    }
+  },
+  {
+    "file": "pv_pepper_bacterial_spot.jpg",
+    "source": "PlantVillage",
+    "expected": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot",
+    "probability": 0.9078,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 15.16,
+    "severity_combined": 15.16,
+    "lesions_classic": 12,
+    "lesions_combined": 12,
+    "boxes": [
+      [
+        48,
+        31,
+        102,
+        129
+      ],
+      [
+        52,
+        173,
+        27,
+        25
+      ],
+      [
+        174,
+        20,
+        18,
+        22
+      ],
+      [
+        53,
+        160,
+        12,
+        10
+      ],
+      [
+        82,
+        193,
+        8,
+        14
+      ],
+      [
+        42,
+        242,
+        16,
+        8
+      ],
+      [
+        169,
+        0,
+        12,
+        10
+      ],
+      [
+        27,
+        114,
+        13,
+        22
+      ],
+      [
+        28,
+        149,
+        7,
+        14
+      ],
+      [
+        66,
+        217,
+        9,
+        11
+      ],
+      [
+        88,
+        209,
+        7,
+        9
+      ],
+      [
+        40,
+        101,
+        7,
+        10
+      ]
+    ],
+    "ms": {
+      "classic": 7.5,
+      "model_cam": 14.4,
+      "combine": 3.6
+    }
+  },
+  {
+    "file": "pv_potato_early_blight.jpg",
+    "source": "PlantVillage",
+    "expected": "Potato___Early_blight",
+    "predicted": "Potato___Early_blight",
+    "probability": 0.9386,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 24.84,
+    "severity_combined": 24.84,
+    "lesions_classic": 23,
+    "lesions_combined": 23,
+    "boxes": [
+      [
+        92,
+        3,
+        72,
+        78
+      ],
+      [
+        147,
+        163,
+        59,
+        81
+      ],
+      [
+        38,
+        73,
+        45,
+        58
+      ],
+      [
+        91,
+        90,
+        48,
+        29
+      ],
+      [
+        148,
+        116,
+        54,
+        37
+      ],
+      [
+        186,
+        138,
+        26,
+        24
+      ],
+      [
+        110,
+        151,
+        29,
+        21
+      ],
+      [
+        110,
+        189,
+        23,
+        22
+      ],
+      [
+        194,
+        96,
+        19,
+        15
+      ],
+      [
+        140,
+        92,
+        22,
+        14
+      ],
+      [
+        157,
+        30,
+        22,
+        13
+      ],
+      [
+        62,
+        35,
+        18,
+        15
+      ],
+      [
+        109,
+        174,
+        16,
+        14
+      ],
+      [
+        170,
+        82,
+        13,
+        9
+      ],
+      [
+        78,
+        176,
+        9,
+        15
+      ],
+      [
+        132,
+        221,
+        13,
+        9
+      ],
+      [
+        49,
+        162,
+        11,
+        8
+      ],
+      [
+        203,
+        57,
+        7,
+        8
+      ],
+      [
+        210,
+        68,
+        8,
+        9
+      ],
+      [
+        86,
+        144,
+        9,
+        9
+      ],
+      [
+        62,
+        159,
+        14,
+        4
+      ],
+      [
+        91,
+        198,
+        9,
+        6
+      ],
+      [
+        210,
+        201,
+        9,
+        9
+      ]
+    ],
+    "ms": {
+      "classic": 6.8,
+      "model_cam": 14.5,
+      "combine": 6.2
+    }
+  },
+  {
+    "file": "pv_tomato_bacterial_spot.jpg",
+    "source": "PlantVillage",
+    "expected": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Bacterial_spot",
+    "probability": 0.9761,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 2.49,
+    "severity_combined": 2.49,
+    "lesions_classic": 3,
+    "lesions_combined": 3,
+    "boxes": [
+      [
+        121,
+        184,
+        43,
+        22
+      ],
+      [
+        120,
+        211,
+        11,
+        14
+      ],
+      [
+        107,
+        232,
+        20,
+        14
+      ]
+    ],
+    "ms": {
+      "classic": 7.9,
+      "model_cam": 15.0,
+      "combine": 1.6
+    }
+  },
+  {
+    "file": "pv_tomato_early_blight.jpg",
+    "source": "PlantVillage",
+    "expected": "Tomato___Early_blight",
+    "predicted": "Tomato___Early_blight",
+    "probability": 0.9315,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 18.52,
+    "severity_combined": 18.31,
+    "lesions_classic": 11,
+    "lesions_combined": 10,
+    "boxes": [
+      [
+        149,
+        13,
+        69,
+        131
+      ],
+      [
+        62,
+        101,
+        45,
+        72
+      ],
+      [
+        212,
+        121,
+        44,
+        67
+      ],
+      [
+        83,
+        174,
+        24,
+        32
+      ],
+      [
+        192,
+        160,
+        17,
+        21
+      ],
+      [
+        232,
+        109,
+        15,
+        11
+      ],
+      [
+        164,
+        30,
+        11,
+        13
+      ],
+      [
+        106,
+        83,
+        8,
+        17
+      ],
+      [
+        122,
+        51,
+        14,
+        9
+      ],
+      [
+        124,
+        73,
+        8,
+        7
+      ]
+    ],
+    "ms": {
+      "classic": 7.6,
+      "model_cam": 16.2,
+      "combine": 3.8
+    }
+  },
+  {
+    "file": "pv_tomato_healthy.jpg",
+    "source": "PlantVillage",
+    "expected": "Tomato___healthy",
+    "predicted": "Tomato___healthy",
+    "probability": 0.9712,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 0.0,
+    "severity_combined": 0.0,
+    "lesions_classic": 0,
+    "lesions_combined": 0,
+    "boxes": [],
+    "ms": {
+      "classic": 6.6,
+      "model_cam": 12.8,
+      "combine": 0.3
+    }
+  },
+  {
+    "file": "pv_tomato_late_blight.jpg",
+    "source": "PlantVillage",
+    "expected": "Tomato___Late_blight",
+    "predicted": "Tomato___Late_blight",
+    "probability": 0.8431,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 15.99,
+    "severity_combined": 15.92,
+    "lesions_classic": 15,
+    "lesions_combined": 14,
+    "boxes": [
+      [
+        139,
+        66,
+        49,
+        42
+      ],
+      [
+        182,
+        100,
+        35,
+        41
+      ],
+      [
+        29,
+        177,
+        20,
+        35
+      ],
+      [
+        26,
+        206,
+        8,
+        27
+      ],
+      [
+        92,
+        187,
+        17,
+        16
+      ],
+      [
+        107,
+        160,
+        10,
+        21
+      ],
+      [
+        67,
+        178,
+        9,
+        7
+      ],
+      [
+        136,
+        50,
+        9,
+        10
+      ],
+      [
+        76,
+        214,
+        8,
+        6
+      ],
+      [
+        128,
+        112,
+        6,
+        7
+      ],
+      [
+        98,
+        130,
+        8,
+        6
+      ],
+      [
+        84,
+        152,
+        4,
+        7
+      ],
+      [
+        130,
+        95,
+        3,
+        6
+      ],
+      [
+        90,
+        208,
+        5,
+        4
+      ]
+    ],
+    "ms": {
+      "classic": 7.1,
+      "model_cam": 14.0,
+      "combine": 4.0
+    }
+  },
+  {
+    "file": "pv_tomato_septoria.jpg",
+    "source": "PlantVillage",
+    "expected": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Septoria_leaf_spot",
+    "probability": 0.964,
+    "uncertain": false,
+    "method": "lab",
+    "cam_threshold": 0.4,
+    "mode": "pixel",
+    "size": [
+      256,
+      256
+    ],
+    "severity_classic": 21.13,
+    "severity_combined": 21.13,
+    "lesions_classic": 10,
+    "lesions_combined": 10,
+    "boxes": [
+      [
+        136,
+        85,
+        71,
+        129
+      ],
+      [
+        144,
+        46,
+        55,
+        35
+      ],
+      [
+        140,
+        20,
+        37,
+        14
+      ],
+      [
+        142,
+        83,
+        16,
+        11
+      ],
+      [
+        71,
+        130,
+        12,
+        9
+      ],
+      [
+        81,
+        74,
+        10,
+        9
+      ],
+      [
+        53,
+        123,
+        8,
+        8
+      ],
+      [
+        43,
+        173,
+        7,
+        11
+      ],
+      [
+        88,
+        191,
+        7,
+        6
+      ],
+      [
+        104,
+        92,
+        6,
+        5
+      ]
+    ],
+    "ms": {
+      "classic": 6.9,
+      "model_cam": 13.8,
+      "combine": 3.1
+    }
+  }
+]

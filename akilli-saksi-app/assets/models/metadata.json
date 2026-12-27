@@ -1,0 +1,48 @@
+{
+  "model": "ResNet18 PlantVillage + PlantDoc robust-v1",
+  "trainingRun": "robust-v1",
+  "selectedEpoch": 9,
+  "classes": 38,
+  "input": [
+    1,
+    3,
+    128,
+    128
+  ],
+  "normalization": "RGB / 255, NCHW",
+  "temperature": 1.0,
+  "sampleCount": 276,
+  "sampleSources": {
+    "plantdoc": 200,
+    "plantvillage": 76
+  },
+  "matchingUncertaintyDecisions": 276,
+  "maxProbabilityDifference": 1.9073486328125e-06,
+  "sha256": "b9da71904a284cd22603cd6995b9219c797fe161100919db439c957d062872af",
+  "checkpointSha256": "bde4df9709940e79b80668362623be8329056580d15b3baea4c5d87920f0fec7",
+  "bytes": 44774606,
+  "limitations": "Numerical CPU parity, not Android device verification or diagnostic accuracy. PlantDoc held-out accuracy 47%.",
+  "outputs": {
+    "probabilities": [
+      1,
+      38
+    ],
+    "features": [
+      1,
+      512,
+      4,
+      4
+    ]
+  },
+  "camExport": {
+    "date": "2026-11-20",
+    "script": "backend/localization/export_cam_onnx.py",
+    "previousSha256": "f3b5b5a89aa505e3d64a92327e7e0125795c1c83b73b11ac3438598d7b0b2374",
+    "images": 257,
+    "maxProbabilityDiffVsPreviousOnnx": 0.0,
+    "maxProbabilityDiffVsPytorch": 1.6689300537109375e-06,
+    "maxFeatureDiffVsPytorch": 1.4543533325195312e-05,
+    "maxCamDiffVsPytorch": 2.175569534301758e-06,
+    "note": "Second output added for on-device CAM; probabilities graph and weights unchanged. Earlier parity fields (sampleCount etc.) describe the robust-v1 PyTorch/ONNX check."
+  }
+}

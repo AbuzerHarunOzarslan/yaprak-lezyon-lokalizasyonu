@@ -1,0 +1,6 @@
+{
+  "name": "lezyon-lokalizasyonu-mobil",
+  "private": true,
+  "engines": { "node": ">=22.18" },
+  "scripts": { "test": "node --test tests/lesion-localization.test.cjs" }
+}

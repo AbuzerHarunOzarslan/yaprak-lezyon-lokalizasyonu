@@ -1,0 +1,340 @@
+[
+  {
+    "file": "pv_tomato_early_blight.jpg",
+    "source": "PlantVillage",
+    "label": "Tomato___Early_blight",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Early_blight/0012b9d2-2130-4a06-a834-b1f3af34f57e___RS_Erly.B%208389.JPG",
+    "original_sha256": "29b79036b67724f6a76895d17ef1b863ad7a7134e03141b1feb601a591336123",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_tomato_late_blight.jpg",
+    "source": "PlantVillage",
+    "label": "Tomato___Late_blight",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Late_blight/0003faa8-4b27-4c65-bf42-6d9e352ca1a5___RS_Late.B%204946.JPG",
+    "original_sha256": "355d9ed5d0212dfc72eeda78118c55966febe086b60ff46fd7702766e92827d3",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_tomato_bacterial_spot.jpg",
+    "source": "PlantVillage",
+    "label": "Tomato___Bacterial_spot",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Bacterial_spot/00416648-be6e-4bd4-bc8d-82f43f8a7240___GCREC_Bact.Sp%203110.JPG",
+    "original_sha256": "3320c46706d434c028aa93fde868140c48604a328844f2b1c553d020bdc9db06",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_tomato_septoria.jpg",
+    "source": "PlantVillage",
+    "label": "Tomato___Septoria_leaf_spot",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___Septoria_leaf_spot/002533c1-722b-44e5-9d2e-91f7747b2543___Keller.St_CG%201831.JPG",
+    "original_sha256": "8e7a02dc0443207b328b1fb797515de3970eef70a9df7e398bfdc9dcc2e69f71",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_apple_scab.jpg",
+    "source": "PlantVillage",
+    "label": "Apple___Apple_scab",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Apple_scab/00075aa8-d81a-4184-8541-b692b78d398a___FREC_Scab%203335.JPG",
+    "original_sha256": "cc34c72a9d19c74ab2fe86204143856e370d0c981a90382535811b262bb15dda",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_apple_black_rot.jpg",
+    "source": "PlantVillage",
+    "label": "Apple___Black_rot",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___Black_rot/0090d05d-d797-4c99-abd4-3b9cb323a5fd___JR_FrgE.S%208727.JPG",
+    "original_sha256": "b5e88d0216fc3212facde4c2d50a60757cf325d28f50381f690c07a1cb41b444",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_grape_black_rot.jpg",
+    "source": "PlantVillage",
+    "label": "Grape___Black_rot",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___Black_rot/00090b0f-c140-4e77-8d20-d39f67b75fcc___FAM_B.Rot%200376.JPG",
+    "original_sha256": "1137e31cadf613ae388e40c7d71450df5af579be3ce3acf41605df5ff5283717",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_corn_common_rust.jpg",
+    "source": "PlantVillage",
+    "label": "Corn_(maize)___Common_rust_",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Corn_%28maize%29___Common_rust_/RS_Rust%201563.JPG",
+    "original_sha256": "c2dca189b2b49c20c92dbf38bcbae8bb4527f1e67d233e5880eb729ae2735946",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_potato_early_blight.jpg",
+    "source": "PlantVillage",
+    "label": "Potato___Early_blight",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Potato___Early_blight/001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B%208178.JPG",
+    "original_sha256": "100079e00ccf046c761599235a1a73db03980fa4847b2a2fe8ea4092bca6bf5c",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_pepper_bacterial_spot.jpg",
+    "source": "PlantVillage",
+    "label": "Pepper,_bell___Bacterial_spot",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Pepper%2C_bell___Bacterial_spot/0022d6b7-d47c-4ee2-ae9a-392a53f48647___JR_B.Spot%208964.JPG",
+    "original_sha256": "a3ff41a119c785e4e37683880c47456ae2a4c27f37538072a08f2103dde2108d",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_tomato_healthy.jpg",
+    "source": "PlantVillage",
+    "label": "Tomato___healthy",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Tomato___healthy/000146ff-92a4-4db6-90ad-8fce2ae4fddd___GH_HL%20Leaf%20259.1.JPG",
+    "original_sha256": "a294299b0518a50ebc275c0ec4519b022cab8b34735039f6c2a089a911f6964e",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_apple_healthy.jpg",
+    "source": "PlantVillage",
+    "label": "Apple___healthy",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Apple___healthy/0055dd26-23a7-4415-ac61-e0b44ebfaf80___RS_HL%205672.JPG",
+    "original_sha256": "23eff20e99a15cc76627faffb0a16caa451047a2e060e787fa2ec7131df4f5f9",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pv_grape_healthy.jpg",
+    "source": "PlantVillage",
+    "label": "Grape___healthy",
+    "url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/master/raw/color/Grape___healthy/00e00912-bf75-4cf8-8b7d-ad64b73bea5f___Mt.N.V_HL%206067.JPG",
+    "original_sha256": "44c142553a462047547fac252e8c343e6f1374d4822a09c859c59d02a8bc88f3",
+    "original_size": [
+      256,
+      256
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY-SA 4.0 (spMohanty/PlantVillage-Dataset; doğrulanmalı)"
+  },
+  {
+    "file": "pd_tomato_early_blight.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___Early_blight",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Early%20blight%20leaf/early_blight1-150x150.jpg",
+    "original_sha256": "9650bd867d436b35710a6c8e5142baf3744910eee250372efe547f23d514980a",
+    "original_size": [
+      150,
+      150
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_tomato_early_blight_field.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___Early_blight",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Early%20blight%20leaf/1234080-Early-Blight.jpg",
+    "original_sha256": "236d96cdae7b29039c3d93147f447394c78a077fec42ce5aadbd0506a0aca0cb",
+    "original_size": [
+      768,
+      768
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_tomato_septoria.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___Septoria_leaf_spot",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/2STEM.jpg",
+    "original_sha256": "a8844aed418d61e8db0e2ef68c9da1ede9c0e3800e0756b6fbf02e0247ad1b7c",
+    "original_size": [
+      367,
+      640
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_tomato_septoria_field.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___Septoria_leaf_spot",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/6134794031202304.jpeg.jpg",
+    "original_sha256": "5fc6710f54773260cd3d3f1444e1a3aa29a9b55c64065ab8eb12851bd4b9b9c5",
+    "original_size": [
+      600,
+      800
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_tomato_bacterial_spot.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___Bacterial_spot",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20bacterial%20spot/%252320%2BBacterial%2BSpot%2Band%2BSpeck.jpg",
+    "original_sha256": "b609929106ab0044de24717ceb091163e7630ec3460ec18c6d9c7bf2b996121c",
+    "original_size": [
+      960,
+      720
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_tomato_late_blight.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___Late_blight",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20late%20blight/110822-206-Tomato-blight.jpg",
+    "original_sha256": "fd87cea75ee543ab40c76fb94cbc40e42d1c848e5f5dd7756e56f44d0367c734",
+    "original_size": [
+      750,
+      499
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_apple_scab.jpg",
+    "source": "PlantDoc",
+    "label": "Apple___Apple_scab",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Apple%20Scab%20Leaf/1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg",
+    "original_sha256": "7af1a2678a7114632f0274947888e29794321fc9e5edc25dd78d16d42017d685",
+    "original_size": [
+      768,
+      514
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_grape_black_rot.jpg",
+    "source": "PlantDoc",
+    "label": "Grape___Black_rot",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/grape%20leaf%20black%20rot/03gb.jpg",
+    "original_sha256": "e8468522aba52f73e8e919658fa833130602633a98aa3033dba6dd1595bc8718",
+    "original_size": [
+      479,
+      302
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_corn_rust.jpg",
+    "source": "PlantDoc",
+    "label": "Corn_(maize)___Common_rust_",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/0796.39maizerust.jpg",
+    "original_sha256": "74f5150ebe2ad2efc2288e5d8764852c8616ae96b9cd0486b72e48c08fb3dc55",
+    "original_size": [
+      432,
+      287
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_potato_early_blight.jpg",
+    "source": "PlantDoc",
+    "label": "Potato___Early_blight",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20early%20blight/earlyblightpotato.jpg",
+    "original_sha256": "c339100d52667a90c43b2f7f36d969e5894849f621b1bbc4a5ba5cf6817b8cbe",
+    "original_size": [
+      465,
+      350
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_pepper_leaf_spot.jpg",
+    "source": "PlantDoc",
+    "label": "Pepper,_bell___Bacterial_spot",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Bell_pepper%20leaf%20spot/00.jpg",
+    "original_sha256": "092fd6fa8208f5c46f10899a8c58543949ad3ee3c7621a4e760d685bfd9f610a",
+    "original_size": [
+      480,
+      360
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_tomato_healthy.jpg",
+    "source": "PlantDoc",
+    "label": "Tomato___healthy",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf/1684.jpg",
+    "original_sha256": "bc0ec6abdabe070a8e98749360809fc8cca196e21661f93a038d75b45e13b18d",
+    "original_size": [
+      563,
+      631
+    ],
+    "resized_to_max_side": null,
+    "license": "CC BY 4.0"
+  },
+  {
+    "file": "pd_apple_healthy.jpg",
+    "source": "PlantDoc",
+    "label": "Apple___healthy",
+    "url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Apple%20leaf/20180511_090912-14gtw8a-e1526047952754.jpg",
+    "original_sha256": "93eaedfb1c29ec24e347500fa9e1e5556ba94af539254caac79c8b471d11b8df",
+    "original_size": [
+      2988,
+      5312
+    ],
+    "resized_to_max_side": 1024,
+    "license": "CC BY 4.0"
+  }
+]

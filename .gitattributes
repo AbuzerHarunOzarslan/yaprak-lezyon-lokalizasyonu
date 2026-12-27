@@ -1,0 +1,5 @@
+* text=auto
+*.onnx binary
+*.png binary
+akilli-saksi-app/tests/fixtures/*.json -text
+akilli-saksi-app/assets/models/*.json -text

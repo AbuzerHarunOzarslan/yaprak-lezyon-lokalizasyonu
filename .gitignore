@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv*/
+.yolo/
+node_modules/
+*.pth
+*.pt
+.env*
+*.keystore
+*.jks
+credentials.json
+firebase-service-account.json
+backend/localization/eval/*/images/
+backend/localization/eval/*/masks/
+backend/localization/eval/atldsd_raw/

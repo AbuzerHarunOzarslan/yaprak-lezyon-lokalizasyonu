@@ -1,0 +1,9 @@
+# Python 3.12 environment for ONNX export/parity (backend/.venv-export); onnxruntime has no 3.15 wheels.
+# torch/torchvision from https://download.pytorch.org/whl/cpu
+torch
+torchvision
+onnx
+onnxruntime
+opencv-python-headless
+numpy
+pillow
