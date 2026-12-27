@@ -119,3 +119,7 @@ En olası sınıf sağlıklı ama emin değilse bölgeler yalnızca kullanıcı 
 ### YOLO11n-seg karşılaştırması (2026-12-27)
 ATLDSD geliştirme bloklarıyla eğitildi (573 eğitim, 123 doğrulama; en iyi epoch 47, güven eşiği 0,15 doğrulamada seçildi). Test Dice: pas 0,915, gri leke 0,780, Alternaria 0,760, kahverengi leke 0,509 (dördü 0,741; hibrit 0,337); PlantSeg 124 görsel 0,160 (hibrit 0,344; fark 0,184, %95 GA 0,139–0,230). Sağlıklı yanlış alarm 8/100 ve 17/46.
 Çalıştırma: `python -m localization.final.yolo_data <ATLDSD klasörü>`, `python localization/final/yolo_train.py`, `yolo_eval.py`, `yolo_figs.py` (Ultralytics 8.4.262, AGPL-3.0).
+
+## Yaprak indeksi: a* ve Excess Green (2026-12-27)
+
+`python -m localization.final.exg_eval`. Lezyon adımı aynı (Lab), yalnızca yaprak indeksi değişti. Dice a* / ExG: PlantSeg 0,336 / 0,135; pas 0,781 / 0,714; gri leke 0,338 / 0,404; Alternaria 0,204 / 0,298; kahverengi 0,048 / 0,038; dört hastalık 0,343 / 0,364. Saha kaybı nedeniyle a* korundu.
